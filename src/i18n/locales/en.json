@@ -8,9 +8,9 @@
     "demo": "Book a Demo"
   },
   "hero": {
-    "title": "PharmaNet",
-    "subtitle": "Your Trusted Pharmacy Network",
-    "description": "Find and order medicines from verified pharmacies near you. Browse products, place orders, and get deliveries — all from the comfort of your home.",
+    "title": "ServiceBook",
+    "subtitle": "Your Trusted Service Provider Network",
+    "description": "Find and booking services from verified service providers near you. Browse services, place bookings, and get deliveries — all from the comfort of your home.",
     "download": "Download App",
     "appStore": "Get it on Google Play",
     "badge": "Multi-Platform"
@@ -18,35 +18,35 @@
   "features": {
     "title": "What We Offer",
     "label": "Features",
-    "subtitle": "Everything you need to manage your health and medications.",
-    "verified_pharmacies": {
-      "title": "Verified Pharmacies",
-      "description": "All pharmacies on PharmaNet are thoroughly checked so you always receive genuine medications from trusted sources."
+    "subtitle": "Everything you need to manage your health and services.",
+    "verified_serviceProviders": {
+      "title": "Verified Service Providers",
+      "description": "All service providers on ServiceBook are thoroughly checked so you always receive genuine services from trusted sources."
     },
-    "products": {
-      "title": "Browse Medicines",
-      "description": "Search a wide selection of medicines and health products with clear prices and availability from pharmacies near you."
+    "services": {
+      "title": "Browse Services",
+      "description": "Search a wide selection of services and health services with clear prices and availability from service providers near you."
     },
-    "orders": {
-      "title": "Order & Delivery",
-      "description": "Place your order and track it every step of the way. Your medications are delivered right to your door."
+    "bookings": {
+      "title": "Booking & Delivery",
+      "description": "Place your booking and track it every step of the way. Your services are delivered right to your door."
     },
     "payments": {
       "title": "Safe Payments",
       "description": "Pay securely using your preferred payment method. All transactions are protected for your peace of mind."
     },
     "chat": {
-      "title": "Talk to Pharmacists",
-      "description": "Chat directly with pharmacists before you buy. Ask questions, get advice, and order with confidence."
+      "title": "Talk to Service Providers",
+      "description": "Chat directly with service providers before you buy. Ask questions, get advice, and booking with confidence."
     },
     "nearby": {
-      "title": "Find Nearby Pharmacies",
-      "description": "Find nearby pharmacies within your geographical area, home, street or workplace."
+      "title": "Find Nearby Service Providers",
+      "description": "Find nearby service providers within your geographical area, home, street or workplace."
     }
   },
   "download": {
-    "title": "Download PharmaNet",
-    "subtitle": "Get the PharmaNet mobile app on your device",
+    "title": "Download ServiceBook",
+    "subtitle": "Get the ServiceBook mobile app on your device",
     "appStore": {
       "title": "Google Play",
       "description": "Official release with automatic updates",
@@ -92,13 +92,13 @@
   "privacy": {
     "title": "Privacy Policy",
     "lastUpdated": "Last Updated: June 10, 2026",
-    "intro": "By continuing to use PharmaNet, you agree to the terms listed below. Your privacy is our highest priority.",
+    "intro": "By continuing to use ServiceBook, you agree to the terms listed below. Your privacy is our highest priority.",
     "section1Title": "1. Information Collection",
-    "section1Content": "We collect your basic identity (name, phone) and medical search data only to provide personalized pharmacy recommendations. We never store credit card info on our servers.",
+    "section1Content": "We collect your basic identity (name, phone) and medical search data only to provide personalized service provider recommendations. We never store credit card info on our servers.",
     "section2Title": "2. Data Usage",
-    "section2Content": "Your data is used solely for facilitating orders between you and licensed pharmacies. It helps us optimize nearby pharmacy search results.",
+    "section2Content": "Your data is used solely for facilitating bookings between you and licensed service providers. It helps us optimize nearby service provider search results.",
     "section3Title": "3. Third-Party Sharing",
-    "section3Content": "PharmaNet does not sell your private data. Only the pharmacy processing your order receives your delivery details.",
+    "section3Content": "ServiceBook does not sell your private data. Only the service provider processing your booking receives your delivery details.",
     "section4Title": "4. Data Security",
     "section4Content": "We use 256-bit encryption for all data transmissions. Our internal systems are monitored 24/7 for security breaches.",
     "contact": "If you have questions about this privacy policy, please visit our",
@@ -109,65 +109,65 @@
     "lastUpdated": "Last updated: June 10, 2026"
   },
   "stats": {
-    "title": "PharmaNet by the Numbers",
-    "categories": "Product Categories",
-    "categoriesDesc": "Wide range of medicines and health products",
+    "title": "ServiceBook by the Numbers",
+    "categories": "Service Categories",
+    "categoriesDesc": "Wide range of services and health services",
     "access": "Ways to Access",
     "accessDesc": "Mobile app and web portal",
     "languages": "Languages",
     "languagesDesc": "Serving English and Amharic speakers",
-    "tracking": "Live Order Tracking",
-    "trackingDesc": "Know where your order is at all times"
+    "tracking": "Live Booking Tracking",
+    "trackingDesc": "Know where your booking is at all times"
   },
   "howItWorks": {
     "title": "How It Works",
     "label": "Simple Process",
-    "subtitle": "Getting your medications delivered is easy with PharmaNet.",
+    "subtitle": "Getting your services delivered is easy with ServiceBook.",
     "step1": {
-      "title": "Find Medicines",
-      "description": "Search by name, scan a barcode, or browse categories to find what you need at nearby pharmacies."
+      "title": "Find Services",
+      "description": "Search by name, scan a barcode, or browse categories to find what you need at nearby service providers."
     },
     "step2": {
-      "title": "Place Order",
-      "description": "Add items to your cart, upload your prescription if needed, and choose your payment method."
+      "title": "Place Booking",
+      "description": "Add items to your cart, upload your booking request if needed, and choose your payment method."
     },
     "step3": {
       "title": "Get Delivery",
-      "description": "Sit back and track your order from the pharmacy to your doorstep with live updates."
+      "description": "Sit back and track your booking from the service provider to your doorstep with live updates."
     }
   },
-  "forPharmacies": {
-    "title": "For Pharmacy Partners",
+  "forServiceProviders": {
+    "title": "For Service Provider Partners",
     "label": "Partners",
-    "description": "Join PharmaNet and grow your pharmacy business. Reach new customers, manage your products online, and increase your sales.",
+    "description": "Join ServiceBook and grow your service provider business. Reach new customers, manage your services online, and increase your sales.",
     "features": {
       "reach": "Reach more customers in your area",
-      "inventory": "Manage your products and stock online",
-      "boost": "Promote your products from as low as 100 ETB",
+      "inventory": "Manage your services and stock online",
+      "boost": "Promote your services from as low as 100 ETB",
       "analytics": "Understand your sales with easy reports",
       "subscription": "Subscribe from 500 ETB per month"
     },
-    "cta": "Join PharmaNet"
+    "cta": "Join ServiceBook"
   },
   "ecosystem": {
-    "title": "Ways to Use PharmaNet",
+    "title": "Ways to Use ServiceBook",
     "label": "Platform",
-    "subtitle": "Access PharmaNet from any device, anywhere.",
+    "subtitle": "Access ServiceBook from any device, anywhere.",
     "customerApp": {
       "title": "Customer App",
-      "description": "Order medicines, track deliveries, and chat with pharmacies — all from your phone."
+      "description": "Booking services, track deliveries, and chat with service providers — all from your phone."
     },
-    "pharmacistApp": {
-      "title": "Pharmacist App",
-      "description": "Manage orders, update stock, and talk to customers wherever you are."
+    "serviceProviderApp": {
+      "title": "Service Provider App",
+      "description": "Manage bookings, update stock, and talk to customers wherever you are."
     },
     "sellerPortal": {
-      "title": "Pharmacy Portal",
-      "description": "Run your pharmacy from your computer — manage sales, promotions, and inventory."
+      "title": "Service Provider Portal",
+      "description": "Run your service provider from your computer — manage sales, promotions, and inventory."
     },
     "adminDashboard": {
       "title": "Admin Center",
-      "description": "Oversee the platform, approve pharmacies, and manage settings from one place."
+      "description": "Oversee the platform, approve service providers, and manage settings from one place."
     }
   },
   "trust": {
@@ -175,8 +175,8 @@
     "label": "Security",
     "subtitle": "Your safety and trust are our top priority.",
     "verified": {
-      "title": "Verified Pharmacies",
-      "description": "Every pharmacy is checked and approved before joining our network so you can trust what you buy."
+      "title": "Verified Service Providers",
+      "description": "Every service provider is checked and approved before joining our network so you can trust what you buy."
     },
     "payments": {
       "title": "Secure Payments",
@@ -192,19 +192,19 @@
     }
   },
   "homeCta": {
-    "title": "Get Started with PharmaNet Today",
-    "description": "Find trusted pharmacies and order medicines from the comfort of your home.",
+    "title": "Get Started with ServiceBook Today",
+    "description": "Find trusted service providers and booking services from the comfort of your home.",
     "googlePlay": "Get it on Google Play",
     "downloadApk": "Download APK",
     "webApp": "Web Portal"
   },
   "demo": {
     "title": "Book a Demo",
-    "subtitle": "See PharmaNet in Action",
-    "description": "Get a personalized walkthrough of the PharmaNet platform for your pharmacy. Learn how to integrate, manage orders, and grow your business with our team.",
+    "subtitle": "See ServiceBook in Action",
+    "description": "Get a personalized walkthrough of the ServiceBook platform for your service provider. Learn how to integrate, manage bookings, and grow your business with our team.",
     "introTitle": "Why Book a Demo?",
-    "intro1": "See how the PharmaNet platform works from both the customer and pharmacy side.",
-    "intro2": "Learn about pharmacy integration, inventory management, and order fulfillment.",
+    "intro1": "See how the ServiceBook platform works from both the customer and service provider side.",
+    "intro2": "Learn about service provider integration, inventory management, and booking fulfillment.",
     "intro3": "Get answers to all your questions from our expert team.",
     "intro4": "Receive training materials and onboarding support for your staff.",
     "stepsTitle": "How It Works",
@@ -215,9 +215,9 @@
     "step3Title": "Live Walkthrough",
     "step3Desc": "Our team will guide you through the platform step by step.",
     "step4Title": "Get Onboarded",
-    "step4Desc": "Start using PharmaNet with full training and support.",
+    "step4Desc": "Start using ServiceBook with full training and support.",
     "contactTitle": "Get in Touch",
-    "contactDesc": "Ready to bring your pharmacy to PharmaNet? Reach out to Alyah Technologies through any of the channels below.",
+    "contactDesc": "Ready to bring your service provider to ServiceBook? Reach out to Alyah Technologies through any of the channels below.",
     "company": "Alyah Technologies",
     "address": "Ambaye Building Floor 3, Room 307, Bahir Dar, Ethiopia",
     "phone": "+251 928 557 755",

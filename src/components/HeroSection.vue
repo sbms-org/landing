@@ -28,7 +28,7 @@ const { t } = useI18n()
               <Download :size="20" />
               {{ t('hero.download') }}
             </router-link>
-            <a href="https://web.pharmanet.bilsul.com" target="_blank" class="btn btn-outline btn-lg">
+            <a href="https://web.servicebook.bilsul.com" target="_blank" class="btn btn-outline btn-lg">
               <Globe :size="20" />
               Web Portal
               <ArrowRight :size="16" />
@@ -51,7 +51,7 @@ const { t } = useI18n()
           </div>
 
           <div class="hero-buttons">
-            <a href="https://play.google.com/store/apps/details?id=com.pharmanet.app" target="_blank" class="download-badge-button">
+            <a href="https://play.google.com/store/apps/details?id=com.servicebook.app" target="_blank" class="download-badge-button">
               <img height="60" src="/images/googleplay.png" alt="Get it on Google Play" />
             </a>
           </div>
@@ -81,7 +81,7 @@ const { t } = useI18n()
 
 .hero-blob {
   position: absolute;
-  border-radius: 50%;
+  bbooking-radius: 50%;
   filter: blur(80px);
   opacity: 0.15;
 }
@@ -123,7 +123,7 @@ const { t } = useI18n()
   padding: 6px 14px;
   background: rgba(5, 150, 105, 0.08);
   color: var(--primary);
-  border-radius: 100px;
+  bbooking-radius: 100px;
   font-size: 13px;
   font-weight: 600;
   margin-bottom: 20px;
@@ -166,7 +166,7 @@ const { t } = useI18n()
 .btn-lg {
   padding: 14px 28px;
   font-size: 16px;
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
 }
 
 .platform-badges {
@@ -182,13 +182,13 @@ const { t } = useI18n()
   gap: 8px;
   padding: 8px 16px;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius);
   transition: var(--transition);
 }
 
 .platform-badge:hover {
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
   background: rgba(5, 150, 105, 0.04);
   transform: translateY(-1px);
 }
@@ -200,7 +200,7 @@ const { t } = useI18n()
   width: 32px;
   height: 32px;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: 8px;
+  bbooking-radius: 8px;
   color: white;
 }
 

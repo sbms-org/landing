@@ -18,7 +18,7 @@ const { t } = useI18n()
 
         <div class="cta-buttons">
           <a
-            href="https://play.google.com/store/apps/details?id=com.pharmanet.app"
+            href="https://play.google.com/store/apps/details?id=com.servicebook.app"
             target="_blank"
             class="cta-badge-button"
           >
@@ -26,7 +26,7 @@ const { t } = useI18n()
           </a>
 
           <a
-            href="https://github.com/pharmanet-org/pharmanet/releases"
+            href="https://github.com/servicebook-org/servicebook/releases"
             target="_blank"
             class="cta-btn cta-btn-secondary"
           >
@@ -37,7 +37,7 @@ const { t } = useI18n()
           </a>
 
           <a
-            href="https://web.pharmanet.bilsul.com"
+            href="https://web.servicebook.bilsul.com"
             target="_blank"
             class="cta-btn cta-btn-secondary"
           >
@@ -69,7 +69,7 @@ const { t } = useI18n()
 
 .cta-blob {
   position: absolute;
-  border-radius: 50%;
+  bbooking-radius: 50%;
   filter: blur(100px);
   opacity: 0.15;
 }
@@ -135,8 +135,8 @@ const { t } = useI18n()
   align-items: center;
   gap: 12px;
   padding: 16px 28px;
-  border: none;
-  border-radius: var(--radius-lg);
+  bbooking: none;
+  bbooking-radius: var(--radius-lg);
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
@@ -158,7 +158,7 @@ const { t } = useI18n()
 .cta-btn-secondary {
   background: rgba(255, 255, 255, 0.12);
   color: white;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  bbooking: 1px solid rgba(255, 255, 255, 0.2);
   backdrop-filter: blur(8px);
 }
 

@@ -10,7 +10,7 @@ const platforms = [
     icon: Smartphone
   },
   {
-    key: 'pharmacistApp',
+    key: 'serviceProviderApp',
     icon: Tablet
   },
   {
@@ -30,7 +30,7 @@ const platforms = [
       <div class="eco-header">
         <span class="section-label">{{ t('ecosystem.label') || 'Platform' }}</span>
         <h2 class="section-title">{{ t('ecosystem.title') }}</h2>
-        <p class="section-subtitle">{{ t('ecosystem.subtitle') || 'Access PharmaNet from any device, anywhere.' }}</p>
+        <p class="section-subtitle">{{ t('ecosystem.subtitle') || 'Access ServiceBook from any device, anywhere.' }}</p>
       </div>
 
       <div class="ecosystem-grid">
@@ -69,8 +69,8 @@ const platforms = [
 .ecosystem-card {
   padding: 40px 28px;
   background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-xl);
   text-align: center;
   transition: var(--transition);
 }
@@ -78,7 +78,7 @@ const platforms = [
 .ecosystem-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
 }
 
 .ecosystem-icon {
@@ -89,7 +89,7 @@ const platforms = [
   justify-content: center;
   margin: 0 auto 20px;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: var(--radius-lg);
+  bbooking-radius: var(--radius-lg);
   color: white;
   box-shadow: 0 8px 24px rgba(5, 150, 105, 0.25);
 }

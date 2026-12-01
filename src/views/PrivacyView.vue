@@ -67,7 +67,7 @@ const sections = [
           <div class="privacy-footer">
             <p>
               {{ t('privacy.contact') }}
-              <a href="https://docs.pharmanet.bilsul.com" target="_blank">{{ t('privacy.contactLink') }}</a>.
+              <a href="https://docs.servicebook.bilsul.com" target="_blank">{{ t('privacy.contactLink') }}</a>.
             </p>
           </div>
         </div>
@@ -97,7 +97,7 @@ const sections = [
 
 .privacy-blob {
   position: absolute;
-  border-radius: 50%;
+  bbooking-radius: 50%;
   filter: blur(80px);
   opacity: 0.1;
 }
@@ -139,7 +139,7 @@ const sections = [
   padding: 6px 14px;
   background: rgba(29, 97, 231, 0.08);
   color: var(--primary);
-  border-radius: 100px;
+  bbooking-radius: 100px;
   font-size: 13px;
   font-weight: 600;
   margin-bottom: 16px;
@@ -171,8 +171,8 @@ const sections = [
   max-width: 760px;
   margin: 0 auto;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-2xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-2xl);
   padding: 48px;
   box-shadow: var(--shadow-lg);
 }
@@ -183,7 +183,7 @@ const sections = [
   color: var(--text-secondary);
   margin-bottom: 48px;
   padding-bottom: 32px;
-  border-bottom: 1px solid var(--border);
+  bbooking-bottom: 1px solid var(--bbooking);
 }
 
 .sections-list {
@@ -210,7 +210,7 @@ const sections = [
   align-items: center;
   justify-content: center;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
   color: white;
   flex-shrink: 0;
 }
@@ -231,7 +231,7 @@ const sections = [
 .privacy-footer {
   margin-top: 48px;
   padding-top: 32px;
-  border-top: 1px solid var(--border);
+  bbooking-top: 1px solid var(--bbooking);
   text-align: center;
 }
 
@@ -271,7 +271,7 @@ const sections = [
 
   .privacy-card {
     padding: 28px 20px;
-    border-radius: var(--radius-xl);
+    bbooking-radius: var(--radius-xl);
   }
 
   .privacy-intro {

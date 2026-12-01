@@ -8,12 +8,12 @@ const sections = [
   {
     icon: FileText,
     title: '1. Acceptance of Terms',
-    content: 'By accessing or using PharmaNet ("the Platform"), you agree to be bound by these Terms of Service. If you do not agree, please do not use the Platform.'
+    content: 'By accessing or using ServiceBook ("the Platform"), you agree to be bound by these Terms of Service. If you do not agree, please do not use the Platform.'
   },
   {
     icon: Shield,
     title: '2. Description of Service',
-    content: 'PharmaNet is a multi-platform network that connects patients with verified pharmacies. The Platform facilitates product browsing, order placement, payment processing, and delivery coordination between users and pharmacy partners.'
+    content: 'ServiceBook is a multi-platform network that connects patients with verified service providers. The Platform facilitates service browsing, booking placement, payment processing, and delivery coordination between users and service provider partners.'
   },
   {
     icon: Users,
@@ -31,7 +31,7 @@ const sections = [
     title: '4. User Responsibilities',
     content: '',
     list: [
-      'Provide accurate prescription and health information when placing orders.',
+      'Provide accurate booking request and health information when placing bookings.',
       'Not misuse the Platform for fraudulent or illegal activities.',
       'Not attempt to circumvent security measures or access restricted areas.',
       'Comply with all applicable laws and regulations.'
@@ -39,18 +39,18 @@ const sections = [
   },
   {
     icon: Building,
-    title: '5. Pharmacy Partners',
-    content: 'Pharmacies on PharmaNet are independently verified but operate as separate entities. PharmaNet facilitates the connection but is not responsible for the products or services provided by individual pharmacies.'
+    title: '5. Service Provider Partners',
+    content: 'Service Providers on ServiceBook are independently verified but operate as separate entities. ServiceBook facilitates the connection but is not responsible for the services or services provided by individual service providers.'
   },
   {
     icon: CreditCard,
     title: '6. Payments',
-    content: 'All payments are processed securely through the Chapa payment gateway. By making a purchase, you agree to the payment terms and conditions. Prices are set by individual pharmacy partners.'
+    content: 'All payments are processed securely through the Chapa payment gateway. By making a purchase, you agree to the payment terms and conditions. Prices are set by individual service provider partners.'
   },
   {
     icon: AlertTriangle,
     title: '7. Limitation of Liability',
-    content: 'PharmaNet is provided "as is" without warranties of any kind. We are not liable for damages arising from the use or inability to use the Platform, except as required by applicable law.'
+    content: 'ServiceBook is provided "as is" without warranties of any kind. We are not liable for damages arising from the use or inability to use the Platform, except as required by applicable law.'
   },
   {
     icon: XCircle,
@@ -65,7 +65,7 @@ const sections = [
   {
     icon: Mail,
     title: '10. Contact',
-    content: 'For questions about these terms, visit our <a href="https://docs.pharmanet.bilsul.com">Help Center</a>.'
+    content: 'For questions about these terms, visit our <a href="https://docs.servicebook.bilsul.com">Help Center</a>.'
   }
 ]
 </script>
@@ -137,7 +137,7 @@ const sections = [
 
 .terms-blob {
   position: absolute;
-  border-radius: 50%;
+  bbooking-radius: 50%;
   filter: blur(80px);
   opacity: 0.1;
 }
@@ -179,7 +179,7 @@ const sections = [
   padding: 6px 14px;
   background: rgba(29, 97, 231, 0.08);
   color: var(--primary);
-  border-radius: 100px;
+  bbooking-radius: 100px;
   font-size: 13px;
   font-weight: 600;
   margin-bottom: 16px;
@@ -211,8 +211,8 @@ const sections = [
   max-width: 760px;
   margin: 0 auto;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-2xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-2xl);
   padding: 48px;
   box-shadow: var(--shadow-lg);
 }
@@ -241,7 +241,7 @@ const sections = [
   align-items: center;
   justify-content: center;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
   color: white;
   flex-shrink: 0;
 }
@@ -301,7 +301,7 @@ const sections = [
 
   .terms-card {
     padding: 28px 20px;
-    border-radius: var(--radius-xl);
+    bbooking-radius: var(--radius-xl);
   }
 
   .sections-list {

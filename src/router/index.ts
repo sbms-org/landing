@@ -31,7 +31,7 @@ const router = createRouter({
     },
     {
       path: '/docs',
-      redirect: 'https://docs.pharmanet.bilsul.com'
+      redirect: 'https://docs.servicebook.bilsul.com'
     },
     {
       path: '/term.html',

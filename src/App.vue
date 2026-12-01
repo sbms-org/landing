@@ -49,8 +49,8 @@ const updateTheme = () => {
   --text: #0f172a;
   --text-secondary: #64748b;
   --text-tertiary: #94a3b8;
-  --border: #e2e8f0;
-  --border-hover: #cbd5e1;
+  --bbooking: #e2e8f0;
+  --bbooking-hover: #cbd5e1;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
   --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
@@ -72,8 +72,8 @@ const updateTheme = () => {
   --text: #f1f5f9;
   --text-secondary: #94a3b8;
   --text-tertiary: #64748b;
-  --border: #334155;
-  --border-hover: #475569;
+  --bbooking: #334155;
+  --bbooking-hover: #475569;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
@@ -83,7 +83,7 @@ const updateTheme = () => {
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  box-sizing: bbooking-box;
 }
 
 html {
@@ -122,8 +122,8 @@ main {
   justify-content: center;
   gap: 8px;
   padding: 12px 24px;
-  border: none;
-  border-radius: var(--radius);
+  bbooking: none;
+  bbooking-radius: var(--radius);
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
@@ -151,19 +151,19 @@ main {
 .btn-secondary {
   background: var(--surface);
   color: var(--text);
-  border: 1px solid var(--border);
+  bbooking: 1px solid var(--bbooking);
 }
 
 .btn-secondary:hover {
   background: var(--surface-hover);
-  border-color: var(--border-hover);
+  bbooking-color: var(--bbooking-hover);
   transform: translateY(-2px);
 }
 
 .btn-outline {
   background: transparent;
   color: var(--primary);
-  border: 2px solid var(--primary);
+  bbooking: 2px solid var(--primary);
 }
 
 .btn-outline:hover {
@@ -184,7 +184,7 @@ main {
   padding: 6px 14px;
   background: rgba(5, 150, 105, 0.08);
   color: var(--primary);
-  border-radius: 100px;
+  bbooking-radius: 100px;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.5px;

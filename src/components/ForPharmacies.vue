@@ -14,13 +14,13 @@ const benefits = [
 </script>
 
 <template>
-  <section class="for-pharmacies section">
+  <section class="for-service providers section">
     <div class="container">
-      <div class="pharmacies-content">
-        <div class="pharmacies-text">
-          <span class="section-label">{{ t('forPharmacies.label') || 'Partners' }}</span>
-          <h2 class="pharmacies-title">{{ t('forPharmacies.title') }}</h2>
-          <p class="pharmacies-description">{{ t('forPharmacies.description') }}</p>
+      <div class="service providers-content">
+        <div class="service providers-text">
+          <span class="section-label">{{ t('forServiceProviders.label') || 'Partners' }}</span>
+          <h2 class="service providers-title">{{ t('forServiceProviders.title') }}</h2>
+          <p class="service providers-description">{{ t('forServiceProviders.description') }}</p>
 
           <div class="benefits-list">
             <div
@@ -31,26 +31,26 @@ const benefits = [
               <div class="benefit-icon">
                 <component :is="benefit.icon" :size="20" />
               </div>
-              <span>{{ t(`forPharmacies.features.${benefit.key}`) }}</span>
+              <span>{{ t(`forServiceProviders.features.${benefit.key}`) }}</span>
             </div>
           </div>
 
           <a
-            href="https://web.pharmanet.bilsul.com"
+            href="https://web.servicebook.bilsul.com"
             target="_blank"
             class="btn btn-primary btn-lg"
           >
-            {{ t('forPharmacies.cta') }}
+            {{ t('forServiceProviders.cta') }}
             <ArrowRight :size="18" />
           </a>
         </div>
 
-        <div class="pharmacies-visual">
-          <div class="pharmacies-card">
-            <div class="pharmacies-card-header">
-              <span class="pharmacies-card-badge">Pharmacy Dashboard</span>
+        <div class="service providers-visual">
+          <div class="service providers-card">
+            <div class="service providers-card-header">
+              <span class="service providers-card-badge">Service Provider Dashboard</span>
             </div>
-            <div class="pharmacies-card-body">
+            <div class="service providers-card-body">
               <div class="ph-card-row" v-for="i in 4" :key="i">
                 <div class="ph-card-avatar" :style="{ background: ['#059669', '#0284c7', '#8b5cf6', '#f59e0b'][i-1] }"></div>
                 <div class="ph-card-lines">
@@ -68,20 +68,20 @@ const benefits = [
 </template>
 
 <style scoped>
-.for-pharmacies {
+.for-service providers {
   background: var(--bg);
   position: relative;
   overflow: hidden;
 }
 
-.pharmacies-content {
+.service providers-content {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 80px;
   align-items: center;
 }
 
-.pharmacies-title {
+.service providers-title {
   font-size: 40px;
   font-weight: 800;
   line-height: 1.1;
@@ -89,7 +89,7 @@ const benefits = [
   letter-spacing: -0.02em;
 }
 
-.pharmacies-description {
+.service providers-description {
   font-size: 17px;
   color: var(--text-secondary);
   line-height: 1.65;
@@ -119,44 +119,44 @@ const benefits = [
   align-items: center;
   justify-content: center;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: 10px;
+  bbooking-radius: 10px;
   color: white;
   flex-shrink: 0;
 }
 
-.pharmacies-visual {
+.service providers-visual {
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.pharmacies-card {
+.service providers-card {
   width: 100%;
   max-width: 400px;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-2xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-2xl);
   overflow: hidden;
   box-shadow: var(--shadow-xl);
   transition: var(--transition-slow);
 }
 
-.pharmacies-card:hover {
+.service providers-card:hover {
   transform: translateY(-6px) scale(1.01);
 }
 
-.pharmacies-card-header {
+.service providers-card-header {
   padding: 20px 24px;
-  border-bottom: 1px solid var(--border);
+  bbooking-bottom: 1px solid var(--bbooking);
 }
 
-.pharmacies-card-badge {
+.service providers-card-badge {
   font-size: 14px;
   font-weight: 600;
   color: var(--primary);
 }
 
-.pharmacies-card-body {
+.service providers-card-body {
   padding: 16px 24px 24px;
   display: flex;
   flex-direction: column;
@@ -169,14 +169,14 @@ const benefits = [
   gap: 12px;
   padding: 12px;
   background: var(--bg);
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
+  bbooking-radius: var(--radius);
+  bbooking: 1px solid var(--bbooking);
 }
 
 .ph-card-avatar {
   width: 32px;
   height: 32px;
-  border-radius: 8px;
+  bbooking-radius: 8px;
   flex-shrink: 0;
 }
 
@@ -190,7 +190,7 @@ const benefits = [
 .ph-card-line {
   display: block;
   height: 8px;
-  border-radius: 4px;
+  bbooking-radius: 4px;
   background: var(--surface);
 }
 
@@ -205,7 +205,7 @@ const benefits = [
 .ph-card-status {
   width: 10px;
   height: 10px;
-  border-radius: 50%;
+  bbooking-radius: 50%;
   flex-shrink: 0;
 }
 
@@ -225,7 +225,7 @@ const benefits = [
 }
 
 @media (max-width: 1024px) {
-  .pharmacies-content {
+  .service providers-content {
     grid-template-columns: 1fr;
     gap: 48px;
     text-align: center;
@@ -242,17 +242,17 @@ const benefits = [
     width: 100%;
   }
 
-  .pharmacies-visual {
+  .service providers-visual {
     grid-row: 1;
   }
 }
 
 @media (max-width: 768px) {
-  .pharmacies-title {
+  .service providers-title {
     font-size: 32px;
   }
 
-  .pharmacies-description {
+  .service providers-description {
     font-size: 16px;
   }
 

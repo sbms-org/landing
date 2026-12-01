@@ -78,7 +78,7 @@ const __VLS_2 = __VLS_1({
 const { default: __VLS_5 } = __VLS_3.slots;
 __VLS_asFunctionalElement1(__VLS_intrinsics.img)({
     src: (__VLS_ctx.logoSrc),
-    alt: "PharmaNet",
+    alt: "ServiceBook",
 });
 __VLS_asFunctionalElement1(__VLS_intrinsics.span, __VLS_intrinsics.span)({});
 // @ts-ignore
@@ -156,7 +156,7 @@ __VLS_asFunctionalElement1(__VLS_intrinsics.a, __VLS_intrinsics.a)({
             // @ts-ignore
             [isMenuOpen,];
         } },
-    href: "https://docs.pharmanet.bilsul.com",
+    href: "https://docs.servicebook.bilsul.com",
     target: "_blank",
     ...{ class: "nav-link" },
 });
@@ -252,7 +252,7 @@ else {
     });
 }
 __VLS_asFunctionalElement1(__VLS_intrinsics.a, __VLS_intrinsics.a)({
-    href: "https://github.com/pharmanet-org",
+    href: "https://github.com/servicebook-org",
     target: "_blank",
     ...{ class: "github-link" },
 });

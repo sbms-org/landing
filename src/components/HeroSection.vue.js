@@ -129,7 +129,7 @@ __VLS_asFunctionalElement1(__VLS_intrinsics.div, __VLS_intrinsics.div)({
 });
 /** @type {__VLS_StyleScopedClasses['hero-buttons']} */ ;
 __VLS_asFunctionalElement1(__VLS_intrinsics.a, __VLS_intrinsics.a)({
-    href: "https://play.google.com/store/apps/details?id=com.pharmanet.app",
+    href: "https://play.google.com/store/apps/details?id=com.servicebook.app",
     target: "_blank",
     ...{ class: "download-badge-button" },
 });
@@ -145,7 +145,7 @@ __VLS_asFunctionalElement1(__VLS_intrinsics.div, __VLS_intrinsics.div)({
 /** @type {__VLS_StyleScopedClasses['hero-image']} */ ;
 __VLS_asFunctionalElement1(__VLS_intrinsics.img)({
     src: "/images/logo.svg",
-    alt: "PharmaNet",
+    alt: "ServiceBook",
 });
 // @ts-ignore
 [];

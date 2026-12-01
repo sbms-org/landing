@@ -46,7 +46,7 @@ const safeT = (key: string, fallback = '') => {
       <div class="container">
         <div class="hero-content">
           <h1 class="hero-title">Request a Demo</h1>
-          <p class="hero-description">Contact us to schedule a demo of PharmaNet.</p>
+          <p class="hero-description">Contact us to schedule a demo of ServiceBook.</p>
           <a href="#contact" class="btn btn-primary btn-lg">Contact Us</a>
         </div>
       </div>
@@ -203,7 +203,7 @@ const safeT = (key: string, fallback = '') => {
 
 .hero-blob {
   position: absolute;
-  border-radius: 50%;
+  bbooking-radius: 50%;
   filter: blur(80px);
   opacity: 0.12;
 }
@@ -245,7 +245,7 @@ const safeT = (key: string, fallback = '') => {
   padding: 6px 14px;
   background: rgba(5, 150, 105, 0.08);
   color: var(--primary);
-  border-radius: 100px;
+  bbooking-radius: 100px;
   font-size: 13px;
   font-weight: 600;
   margin-bottom: 20px;
@@ -274,7 +274,7 @@ const safeT = (key: string, fallback = '') => {
 .btn-lg {
   padding: 14px 28px;
   font-size: 16px;
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
 }
 
 .demo-intro {
@@ -300,13 +300,13 @@ const safeT = (key: string, fallback = '') => {
   gap: 16px;
   padding: 24px;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-lg);
   transition: var(--transition);
 }
 
 .intro-card:hover {
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
   box-shadow: var(--shadow);
 }
 
@@ -317,7 +317,7 @@ const safeT = (key: string, fallback = '') => {
   align-items: center;
   justify-content: center;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: var(--radius-sm);
+  bbooking-radius: var(--radius-sm);
   color: white;
   flex-shrink: 0;
 }
@@ -360,7 +360,7 @@ const safeT = (key: string, fallback = '') => {
   justify-content: center;
   margin: 0 auto 16px;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: 50%;
+  bbooking-radius: 50%;
   color: white;
   box-shadow: 0 6px 20px rgba(5, 150, 105, 0.25);
 }
@@ -401,8 +401,8 @@ const safeT = (key: string, fallback = '') => {
   max-width: 680px;
   margin: 0 auto;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-2xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-2xl);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
 }
@@ -430,7 +430,7 @@ const safeT = (key: string, fallback = '') => {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  border-bottom: 1px solid var(--border);
+  bbooking-bottom: 1px solid var(--bbooking);
 }
 
 .contact-item {
@@ -491,8 +491,8 @@ const safeT = (key: string, fallback = '') => {
   gap: 8px;
   padding: 10px 18px;
   background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius);
   color: var(--text-secondary);
   text-decoration: none;
   font-size: 14px;
@@ -501,7 +501,7 @@ const safeT = (key: string, fallback = '') => {
 }
 
 .social-link:hover {
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
   color: var(--primary);
   background: rgba(5, 150, 105, 0.04);
   transform: translateY(-2px);

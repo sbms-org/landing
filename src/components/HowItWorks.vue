@@ -29,7 +29,7 @@ const steps = [
       <div class="how-header">
         <span class="section-label">{{ t('howItWorks.label') || 'Simple Process' }}</span>
         <h2 class="section-title">{{ t('howItWorks.title') }}</h2>
-        <p class="section-subtitle">{{ t('howItWorks.subtitle') || 'Getting your medications delivered is easy with PharmaNet.' }}</p>
+        <p class="section-subtitle">{{ t('howItWorks.subtitle') || 'Getting your services delivered is easy with ServiceBook.' }}</p>
       </div>
 
       <div class="steps-container">
@@ -76,8 +76,8 @@ const steps = [
   text-align: center;
   padding: 40px 28px;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-xl);
   transition: var(--transition);
   position: relative;
 }
@@ -85,7 +85,7 @@ const steps = [
 .step-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
 }
 
 .step-number {
@@ -108,7 +108,7 @@ const steps = [
   justify-content: center;
   margin: 0 auto 20px;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: var(--radius-lg);
+  bbooking-radius: var(--radius-lg);
   color: white;
   box-shadow: 0 8px 24px rgba(5, 150, 105, 0.25);
 }
