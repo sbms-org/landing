@@ -39,8 +39,8 @@ const logoSrc = '/images/icon.png'
     <div class="container">
       <div class="header-content">
         <RouterLink to="/" class="logo">
-          <img :src="logoSrc" alt="PharmaNet" />
-          <span>PharmaNet</span>
+          <img :src="logoSrc" alt="ServiceBook" />
+          <span>ServiceBook</span>
         </RouterLink>
 
         <nav class="nav" :class="{ 'nav-open': isMenuOpen }">
@@ -54,7 +54,7 @@ const logoSrc = '/images/icon.png'
             <RouterLink to="/demo" class="nav-link nav-link-demo" @click="isMenuOpen = false">
               {{ t('nav.demo') }}
             </RouterLink>
-            <a href="https://docs.pharmanet.bilsul.com" target="_blank" class="nav-link" @click="isMenuOpen = false">
+            <a href="https://docs.servicebook.bilsul.com" target="_blank" class="nav-link" @click="isMenuOpen = false">
               {{ t('nav.docs') }}
             </a>
             <RouterLink to="/privacy" class="nav-link" @click="isMenuOpen = false">
@@ -157,7 +157,7 @@ const logoSrc = '/images/icon.png'
   font-weight: 500;
   font-size: 15px;
   padding: 8px 16px;
-  border-radius: var(--radius-sm);
+  bbooking-radius: var(--radius-sm);
   transition: var(--transition);
 }
 
@@ -200,18 +200,18 @@ const logoSrc = '/images/icon.png'
   align-items: center;
   gap: 4px;
   padding: 8px 12px;
-  border: 1px solid var(--border);
+  bbooking: 1px solid var(--bbooking);
   background: var(--bg);
   color: var(--text-secondary);
   cursor: pointer;
-  border-radius: var(--radius-sm);
+  bbooking-radius: var(--radius-sm);
   transition: var(--transition);
   font-size: 14px;
   font-weight: 500;
 }
 
 .lang-button:hover {
-  border-color: var(--border-hover);
+  bbooking-color: var(--bbooking-hover);
   color: var(--text);
 }
 
@@ -228,8 +228,8 @@ const logoSrc = '/images/icon.png'
   top: calc(100% + 4px);
   right: 0;
   background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius);
   box-shadow: var(--shadow-lg);
   min-width: 140px;
   overflow: hidden;
@@ -240,7 +240,7 @@ const logoSrc = '/images/icon.png'
   display: block;
   width: 100%;
   padding: 10px 16px;
-  border: none;
+  bbooking: none;
   background: none;
   color: var(--text-secondary);
   text-align: left;
@@ -265,16 +265,16 @@ const logoSrc = '/images/icon.png'
   justify-content: center;
   width: 38px;
   height: 38px;
-  border: 1px solid var(--border);
+  bbooking: 1px solid var(--bbooking);
   background: var(--bg);
   color: var(--text-secondary);
   cursor: pointer;
-  border-radius: var(--radius-sm);
+  bbooking-radius: var(--radius-sm);
   transition: var(--transition);
 }
 
 .icon-btn:hover {
-  border-color: var(--border-hover);
+  bbooking-color: var(--bbooking-hover);
   color: var(--text);
   background: var(--surface);
 }
@@ -309,8 +309,8 @@ const logoSrc = '/images/icon.png'
     left: 16px;
     right: 16px;
     background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-xl);
+    bbooking: 1px solid var(--bbooking);
+    bbooking-radius: var(--radius-xl);
     flex-direction: column;
     padding: 16px;
     gap: 4px;
@@ -320,7 +320,7 @@ const logoSrc = '/images/icon.png'
   .nav-link {
     padding: 14px 16px;
     font-size: 16px;
-    border-radius: var(--radius);
+    bbooking-radius: var(--radius);
   }
 
   .menu-toggle {

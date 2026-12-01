@@ -24,7 +24,7 @@ const error = ref(false)
 
 onMounted(async () => {
   try {
-    const res = await fetch('https://api.github.com/repos/pharmanet-org/mobile-releases/releases/latest')
+    const res = await fetch('https://api.github.com/repos/servicebook-org/mobile-releases/releases/latest')
     if (!res.ok) throw new Error('Failed to fetch')
     const data = await res.json()
     latestRelease.value = {
@@ -95,7 +95,7 @@ const platforms = [
           <p class="hero-subtitle">{{ t('download.subtitle') }}</p>
 
           <div class="hero-actions">
-            <a href="https://play.google.com/store/apps/details?id=com.pharmanet.app" target="_blank" class="download-badge-button">
+            <a href="https://play.google.com/store/apps/details?id=com.servicebook.app" target="_blank" class="download-badge-button">
               <img height="60" src="/images/googleplay.png" alt="Get it on Google Play" />
             </a>
           </div>
@@ -171,7 +171,7 @@ const platforms = [
 
         <div class="help-section">
           <p>Don't know which architecture your device uses?</p>
-          <a href="https://docs.pharmanet.bilsul.com" target="_blank" class="btn btn-outline">
+          <a href="https://docs.servicebook.bilsul.com" target="_blank" class="btn btn-outline">
             Check our guide
             <ChevronDown :size="16" class="help-arrow" />
           </a>
@@ -202,7 +202,7 @@ const platforms = [
 
 .hero-blob {
   position: absolute;
-  border-radius: 50%;
+  bbooking-radius: 50%;
   filter: blur(80px);
   opacity: 0.12;
 }
@@ -244,7 +244,7 @@ const platforms = [
   padding: 6px 14px;
   background: rgba(5, 150, 105, 0.08);
   color: var(--primary);
-  border-radius: 100px;
+  bbooking-radius: 100px;
   font-size: 13px;
   font-weight: 600;
   margin-bottom: 20px;
@@ -280,7 +280,7 @@ const platforms = [
 .btn-lg {
   padding: 14px 28px;
   font-size: 16px;
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
 }
 
 .hero-meta {
@@ -293,7 +293,7 @@ const platforms = [
 }
 
 .meta-dot {
-  color: var(--border);
+  color: var(--bbooking);
 }
 
 .meta-loading {
@@ -330,8 +330,8 @@ const platforms = [
   gap: 16px;
   padding: 20px 24px;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-lg);
   color: var(--primary);
 }
 
@@ -359,15 +359,15 @@ const platforms = [
 
 .platform-card {
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-xl);
   overflow: hidden;
   transition: var(--transition);
 }
 
 .platform-card:hover {
   box-shadow: var(--shadow-lg);
-  border-color: var(--border-hover);
+  bbooking-color: var(--bbooking-hover);
 }
 
 .platform-header {
@@ -375,7 +375,7 @@ const platforms = [
   align-items: center;
   gap: 16px;
   padding: 24px 28px;
-  border-bottom: 1px solid var(--border);
+  bbooking-bottom: 1px solid var(--bbooking);
 }
 
 .platform-icon {
@@ -385,7 +385,7 @@ const platforms = [
   align-items: center;
   justify-content: center;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
   color: white;
   flex-shrink: 0;
 }
@@ -414,15 +414,15 @@ const platforms = [
   justify-content: space-between;
   padding: 16px 20px;
   background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius);
   text-decoration: none;
   transition: var(--transition);
   cursor: pointer;
 }
 
 .variant-button:hover {
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
   background: rgba(5, 150, 105, 0.03);
   transform: translateX(4px);
 }
@@ -452,7 +452,7 @@ const platforms = [
   align-items: center;
   justify-content: center;
   background: var(--surface);
-  border-radius: var(--radius-sm);
+  bbooking-radius: var(--radius-sm);
   color: var(--text-secondary);
   transition: var(--transition);
 }

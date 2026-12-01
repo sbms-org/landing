@@ -26,7 +26,7 @@ pnpm install
 pnpm dev
 ```
 
-### Type-Check, Compile and Minify for Production
+### Type-Check, Compile and Minify for Serviceion
 
 ```sh
 pnpm build

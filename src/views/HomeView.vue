@@ -3,7 +3,7 @@ import HeroSection from '../components/HeroSection.vue'
 import StatsBar from '../components/StatsBar.vue'
 import HowItWorks from '../components/HowItWorks.vue'
 import FeaturesSection from '../components/FeaturesSection.vue'
-import ForPharmacies from '../components/ForPharmacies.vue'
+import ForService Providers from '../components/ForService Providers.vue'
 import PlatformEcosystem from '../components/PlatformEcosystem.vue'
 import TrustSecurity from '../components/TrustSecurity.vue'
 import HomeDownloadCta from '../components/HomeDownloadCta.vue'
@@ -16,7 +16,7 @@ import HomeDownloadCta from '../components/HomeDownloadCta.vue'
     <StatsBar />
     <HowItWorks />
     <FeaturesSection />
-    <ForPharmacies />
+    <ForService Providers />
     <PlatformEcosystem />
     <TrustSecurity />
     <HomeDownloadCta />

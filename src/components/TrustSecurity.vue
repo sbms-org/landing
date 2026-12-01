@@ -69,8 +69,8 @@ const pillars = [
 .trust-card {
   padding: 40px 28px;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-xl);
   text-align: center;
   transition: var(--transition);
   position: relative;
@@ -92,7 +92,7 @@ const pillars = [
 .trust-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
 }
 
 .trust-card:hover::after {
@@ -107,7 +107,7 @@ const pillars = [
   justify-content: center;
   margin: 0 auto 20px;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: var(--radius-lg);
+  bbooking-radius: var(--radius-lg);
   color: white;
   box-shadow: 0 8px 24px rgba(5, 150, 105, 0.25);
 }

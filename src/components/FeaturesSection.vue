@@ -6,19 +6,19 @@ const { t } = useI18n()
 
 const features = [
   {
-    key: 'verified_pharmacies',
+    key: 'verified_serviceProviders',
     icon: ShieldCheck,
     image: '/images/verified.png'
   },
   {
-    key: 'products',
+    key: 'services',
     icon: Pill,
     image: '/images/find.png'
   },
   {
-    key: 'orders',
+    key: 'bookings',
     icon: Package,
-    image: '/images/order.png'
+    image: '/images/booking.png'
   },
   {
     key: 'payments',
@@ -44,7 +44,7 @@ const features = [
       <div class="features-header">
         <span class="section-label">{{ t('features.label') || 'Features' }}</span>
         <h2 class="section-title">{{ t('features.title') }}</h2>
-        <p class="section-subtitle">{{ t('features.subtitle') || 'Everything you need to manage your health and medications.' }}</p>
+        <p class="section-subtitle">{{ t('features.subtitle') || 'Everything you need to manage your health and services.' }}</p>
       </div>
 
       <div class="features-list">
@@ -117,8 +117,8 @@ const features = [
   width: 100%;
   max-width: 480px;
   background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-2xl);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-2xl);
   padding: 20px;
   box-shadow: var(--shadow-lg);
   transition: var(--transition);
@@ -127,13 +127,13 @@ const features = [
 .feature-image-card:hover {
   transform: translateY(-4px) scale(1.01);
   box-shadow: var(--shadow-xl);
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
 }
 
 .feature-image-card img {
   width: 100%;
   height: auto;
-  border-radius: var(--radius-xl);
+  bbooking-radius: var(--radius-xl);
   display: block;
 }
 
@@ -147,7 +147,7 @@ const features = [
   align-items: center;
   justify-content: center;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
   color: white;
   box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
   z-index: 2;

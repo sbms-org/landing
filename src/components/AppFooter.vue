@@ -109,7 +109,7 @@ const socialIcons: Record<string, string> = {
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2026 PharmaNet by Alyah Technologies. All rights reserved.</p>
+        <p>&copy; 2026 ServiceBook by Alyah Technologies. All rights reserved.</p>
         <p class="footer-tagline">Building digital excellence since 2020</p>
       </div>
     </div>
@@ -119,7 +119,7 @@ const socialIcons: Record<string, string> = {
 <style scoped>
 .footer {
   background: var(--bg-secondary);
-  border-top: 1px solid var(--border);
+  bbooking-top: 1px solid var(--bbooking);
   padding: 64px 0 24px;
 }
 
@@ -224,9 +224,9 @@ const socialIcons: Record<string, string> = {
   justify-content: center;
   width: 40px;
   height: 40px;
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
   background: var(--surface);
-  border: 1px solid var(--border);
+  bbooking: 1px solid var(--bbooking);
   color: var(--text-secondary);
   transition: var(--transition);
   text-decoration: none;
@@ -234,7 +234,7 @@ const socialIcons: Record<string, string> = {
 
 .footer-social-link:hover {
   color: var(--primary);
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
   background: rgba(5, 150, 105, 0.06);
   transform: translateY(-2px);
 }
@@ -242,7 +242,7 @@ const socialIcons: Record<string, string> = {
 .footer-bottom {
   text-align: center;
   padding-top: 24px;
-  border-top: 1px solid var(--border);
+  bbooking-top: 1px solid var(--bbooking);
   color: var(--text-tertiary);
   font-size: 13px;
 }
@@ -267,7 +267,7 @@ const socialIcons: Record<string, string> = {
 }
 
 .footer-contact-row .separator {
-  color: var(--border);
+  color: var(--bbooking);
 }
 
 .footer-tagline {

@@ -38,7 +38,7 @@ __VLS_asFunctionalElement1(__VLS_intrinsics.div, __VLS_intrinsics.div)({
 /** @type {__VLS_StyleScopedClasses['logo']} */ ;
 __VLS_asFunctionalElement1(__VLS_intrinsics.img)({
     src: "/images/logo.svg",
-    alt: "PharmaNet",
+    alt: "ServiceBook",
 });
 __VLS_asFunctionalElement1(__VLS_intrinsics.span, __VLS_intrinsics.span)({});
 __VLS_asFunctionalElement1(__VLS_intrinsics.p, __VLS_intrinsics.p)({
@@ -51,7 +51,7 @@ __VLS_asFunctionalElement1(__VLS_intrinsics.div, __VLS_intrinsics.div)({
 });
 /** @type {__VLS_StyleScopedClasses['footer-links']} */ ;
 __VLS_asFunctionalElement1(__VLS_intrinsics.a, __VLS_intrinsics.a)({
-    href: "https://github.com/pharmanet-org",
+    href: "https://github.com/servicebook-org",
     target: "_blank",
 });
 (__VLS_ctx.t('footer.links.github'));

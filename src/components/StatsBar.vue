@@ -117,8 +117,8 @@ onUnmounted(() => {
   text-align: center;
   padding: 32px 20px;
   background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  bbooking: 1px solid var(--bbooking);
+  bbooking-radius: var(--radius-lg);
   transition: var(--transition);
   position: relative;
   overflow: hidden;
@@ -139,7 +139,7 @@ onUnmounted(() => {
 .stat-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-lg);
-  border-color: var(--primary);
+  bbooking-color: var(--primary);
 }
 
 .stat-card:hover::before {
@@ -154,7 +154,7 @@ onUnmounted(() => {
   justify-content: center;
   margin: 0 auto 16px;
   background: linear-gradient(135deg, rgba(5, 150, 105, 0.1), rgba(2, 132, 199, 0.1));
-  border-radius: var(--radius);
+  bbooking-radius: var(--radius);
   color: var(--primary);
 }
 
