@@ -1,39 +1,22 @@
-# .
+# ServiceBook marketing site (retired)
 
-This template should help get you started developing with Vue 3 in Vite.
+> **Retired on 2026-12-07.** This repository is not part of the revision-2
+> SBMS delivery and must not be deployed. See [`RETIRED.md`](./RETIRED.md).
 
-## Recommended IDE Setup
+The revision-2 product documentation lives in:
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- `api/docs/` — requirements extract, roles matrix, API contract, schema, decisions
+- `technical/docs/` — developer documentation
+- `guide-docs/` — client and provider guides
 
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+## Historical build instructions
 
 ```sh
 pnpm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 pnpm dev
-```
-
-### Type-Check, Compile and Minify for Serviceion
-
-```sh
 pnpm build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
 pnpm lint
 ```
+
+The build is left here for reference only. The copy still contains legacy
+pharmacy and delivery assumptions outside the pages already corrected.

@@ -10,7 +10,7 @@
   "hero": {
     "title": "ServiceBook",
     "subtitle": "Your Trusted Service Provider Network",
-    "description": "Find and booking services from verified service providers near you. Browse services, place bookings, and get deliveries — all from the comfort of your home.",
+    "description": "Find and book services from verified service providers near you. Browse services, compare availability, and book from home.",
     "download": "Download App",
     "appStore": "Get it on Google Play",
     "badge": "Multi-Platform"
@@ -32,8 +32,8 @@
       "description": "Place your booking and track it every step of the way. Your services are delivered right to your door."
     },
     "payments": {
-      "title": "Safe Payments",
-      "description": "Pay securely using your preferred payment method. All transactions are protected for your peace of mind."
+      "title": "Direct Settlement",
+      "description": "ServiceBook does not process payments in this release. The client and provider settle directly using their agreed method."
     },
     "chat": {
       "title": "Talk to Service Providers",
@@ -94,11 +94,11 @@
     "lastUpdated": "Last Updated: June 10, 2026",
     "intro": "By continuing to use ServiceBook, you agree to the terms listed below. Your privacy is our highest priority.",
     "section1Title": "1. Information Collection",
-    "section1Content": "We collect your basic identity (name, phone) and medical search data only to provide personalized service provider recommendations. We never store credit card info on our servers.",
+    "section1Content": "We collect your basic identity (name, phone) and booking search data only to provide personalised service provider recommendations. We never store card details on our servers.",
     "section2Title": "2. Data Usage",
-    "section2Content": "Your data is used solely for facilitating bookings between you and licensed service providers. It helps us optimize nearby service provider search results.",
+    "section2Content": "Your data is used solely for facilitating bookings between you and verified service providers. It helps us optimize nearby service provider search results.",
     "section3Title": "3. Third-Party Sharing",
-    "section3Content": "ServiceBook does not sell your private data. Only the service provider processing your booking receives your delivery details.",
+    "section3Content": "ServiceBook does not sell your private data. Only the service provider fulfilling your booking receives the service address you choose to share.",
     "section4Title": "4. Data Security",
     "section4Content": "We use 256-bit encryption for all data transmissions. Our internal systems are monitored 24/7 for security breaches.",
     "contact": "If you have questions about this privacy policy, please visit our",
@@ -106,7 +106,7 @@
   },
   "terms": {
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: June 10, 2026"
+    "lastUpdated": "Last updated: December 7, 2026"
   },
   "stats": {
     "title": "ServiceBook by the Numbers",
@@ -179,8 +179,8 @@
       "description": "Every service provider is checked and approved before joining our network so you can trust what you buy."
     },
     "payments": {
-      "title": "Secure Payments",
-      "description": "Your payment details are always protected. Pay with confidence using your preferred method."
+      "title": "Direct Settlement",
+      "description": "Payments are settled directly between the client and the provider. ServiceBook does not hold funds or process card payments."
     },
     "privacy": {
       "title": "Your Privacy Matters",

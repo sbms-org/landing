@@ -13,7 +13,7 @@ const sections = [
   {
     icon: Shield,
     title: '2. Description of Service',
-    content: 'ServiceBook is a multi-platform network that connects patients with verified service providers. The Platform facilitates service browsing, booking placement, payment processing, and delivery coordination between users and service provider partners.'
+    content: 'ServiceBook is a multi-platform network that connects clients with independent, verified service providers. The Platform supports service discovery, booking, check-in and check-out, reviews and issue reporting. ServiceBook does not process payments in this release.'
   },
   {
     icon: Users,
@@ -31,7 +31,7 @@ const sections = [
     title: '4. User Responsibilities',
     content: '',
     list: [
-      'Provide accurate booking request and health information when placing bookings.',
+      'Provide accurate booking and service information when placing bookings.',
       'Not misuse the Platform for fraudulent or illegal activities.',
       'Not attempt to circumvent security measures or access restricted areas.',
       'Comply with all applicable laws and regulations.'
@@ -40,12 +40,12 @@ const sections = [
   {
     icon: Building,
     title: '5. Service Provider Partners',
-    content: 'Service Providers on ServiceBook are independently verified but operate as separate entities. ServiceBook facilitates the connection but is not responsible for the services or services provided by individual service providers.'
+    content: 'Service Providers on ServiceBook are independently verified but operate as separate entities. ServiceBook facilitates the connection but is not responsible for the services provided by individual service providers.'
   },
   {
     icon: CreditCard,
     title: '6. Payments',
-    content: 'All payments are processed securely through the Chapa payment gateway. By making a purchase, you agree to the payment terms and conditions. Prices are set by individual service provider partners.'
+    content: 'ServiceBook does not process payments, hold funds or issue refunds in this release. The client and provider settle directly using their agreed method. Prices are set by individual service providers.'
   },
   {
     icon: AlertTriangle,
